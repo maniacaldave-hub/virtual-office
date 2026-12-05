@@ -15,7 +15,7 @@
       "plate": "LEA - BOT MANAGER",
       "status": "waiting",
       "boss": false,
-      "task": "No current task. The virtual office is finished. Waiting on David: 3 items for review.",
+      "task": "No current task. The DAC Hub is finished. Waiting on David: 3 items for review.",
       "bubble": ["Waiting on David:", "3 items for review"],
       "report": null,
       "waiting_items": [
@@ -115,7 +115,7 @@
   ],
   "events": {
     "lea": [
-      { "t": "11:07 PM, 4 Dec", "text": "Finished the virtual office." },
+      { "t": "11:07 PM, 4 Dec", "text": "Finished the DAC Hub." },
       { "t": "9:48 PM, 4 Dec", "text": "Started the animated office rebuild." }
     ],
     "michelle": [
