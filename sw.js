@@ -1,5 +1,5 @@
-/* DAC Hub service worker assets/index-z-m-G0Gf.js — generated, do not edit. */
-const VERSION = "assets/index-z-m-G0Gf.js";
+/* DAC Hub service worker assets/index-z-m-G0Gf.js+icons-5735ce35 — generated, do not edit. */
+const VERSION = "assets/index-z-m-G0Gf.js+icons-5735ce35";
 const CACHE = 'dac-hub-' + VERSION;
 const PRECACHE = [
   "./",
