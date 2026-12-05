@@ -1,0 +1,141 @@
+{
+  "as_of": "12:25 AM, Saturday 5 Dec 2026",
+  "priorities": [
+    "Video script v2",
+    "Insurance post drafts",
+    "Quotation terms + PDPA clause",
+    "Poster questions"
+  ],
+  "bots": [
+    {
+      "id": "lea",
+      "name": "Boss Lea",
+      "short": "Lea",
+      "role": "Bot Manager",
+      "plate": "LEA - BOT MANAGER",
+      "status": "waiting",
+      "boss": false,
+      "task": "No current task. The virtual office is finished. Waiting on David: 3 items for review.",
+      "bubble": ["Waiting on David:", "3 items for review"],
+      "report": null,
+      "waiting_items": [
+        "The bot team showcase posters for David's presentation, waiting on his feedback.",
+        "A new quotation terms draft with a PDPA clause, waiting on a few decisions about wording and layout.",
+        "One admin check, waiting on David's review."
+      ],
+      "icon": "icons/lea.png"
+    },
+    {
+      "id": "michelle",
+      "name": "Post Pakar Michelle",
+      "short": "Michelle",
+      "role": "Social posts and videos",
+      "plate": "POST PAKAR MICHELLE",
+      "status": "waiting",
+      "boss": false,
+      "task": "Video script v2 for this week's AI plan comparison video is ready, with a new sign-off line. Waiting for David's approval before recording. The insurance post drafts are also ready for review.",
+      "bubble": ["Video script v2:", "waiting on David"],
+      "report": null,
+      "waiting_items": [
+        "Approve video script v2 for recording.",
+        "Review the LinkedIn post draft about the agentic AI insurance class."
+      ],
+      "icon": "icons/michelle.png"
+    },
+    {
+      "id": "kenji",
+      "name": "Komuniti Kaki Kenji",
+      "short": "Kenji",
+      "role": "AI Community WhatsApp",
+      "plate": "KAKI KENJI",
+      "status": "idle",
+      "boss": false,
+      "task": "No current task. Last posted the Agentic & Automation class recap to the community group at 7:37 PM.",
+      "bubble": null,
+      "report": ["Recap posted!", "Community group, 7:37 PM"],
+      "waiting_items": [],
+      "icon": "icons/kenji.png"
+    },
+    {
+      "id": "karen",
+      "name": "Kira Kira Karen",
+      "short": "Karen",
+      "role": "Finance",
+      "plate": "KIRA KIRA KAREN",
+      "status": "idle",
+      "boss": false,
+      "task": "No current task. Last worked on Fri 27 Nov, when she delivered a sample finance dashboard.",
+      "bubble": null,
+      "report": null,
+      "waiting_items": [],
+      "icon": "icons/karen.png"
+    },
+    {
+      "id": "priya",
+      "name": "Promosi Priya",
+      "short": "Priya",
+      "role": "Marketing",
+      "plate": "PROMOSI PRIYA",
+      "status": "idle",
+      "boss": false,
+      "task": "No current task. Last worked on Tue 1 Dec, when she sent a poster draft for the 3-day program with three questions for David.",
+      "bubble": null,
+      "report": null,
+      "waiting_items": [],
+      "icon": "icons/priya.png"
+    },
+    {
+      "id": "dina",
+      "name": "Dokumen Dina",
+      "short": "Dina",
+      "role": "Admin and docs",
+      "plate": "DOKUMEN DINA",
+      "status": "idle",
+      "boss": false,
+      "task": "No current task. Finished a training-grant check at 6:48 PM.",
+      "bubble": null,
+      "report": ["Grant check done!", "Summary is on your desk"],
+      "waiting_items": [],
+      "icon": "icons/dina.png"
+    },
+    {
+      "id": "david",
+      "name": "David Hooi",
+      "short": "David",
+      "role": "Boss",
+      "plate": "BOSS - DAVID HOOI",
+      "status": "idle",
+      "boss": true,
+      "task": "The boss. The bots report to his desk.",
+      "bubble": null,
+      "report": null,
+      "waiting_items": [],
+      "icon": "icons/david.png"
+    }
+  ],
+  "events": {
+    "lea": [
+      { "t": "11:07 PM, 4 Dec", "text": "Finished the virtual office." },
+      { "t": "9:48 PM, 4 Dec", "text": "Started the animated office rebuild." }
+    ],
+    "michelle": [
+      { "t": "10:32 PM, 4 Dec", "text": "Updated the script ending (script v2) and asked if the rest is good to record." },
+      { "t": "10:27 PM, 4 Dec", "text": "Pasted the full voiceover script for David." },
+      { "t": "10:21 PM, 4 Dec", "text": "Re-sent script v1 when David asked for this week's video plan." },
+      { "t": "7:28 PM, 4 Dec", "text": "Made the LinkedIn insurance class post fully English, as David asked." }
+    ],
+    "kenji": [
+      { "t": "7:37 PM, 4 Dec", "text": "Posted the Agentic & Automation class recap to the community group." },
+      { "t": "7:23 PM, 4 Dec", "text": "Posted today's AI video tip." }
+    ],
+    "karen": [
+      { "t": "10:57 PM, 27 Nov", "text": "Delivered a sample finance dashboard." }
+    ],
+    "priya": [
+      { "t": "8:41 PM, 1 Dec", "text": "Sent a poster draft for the 3-day program with three questions for David." }
+    ],
+    "dina": [
+      { "t": "6:48 PM, 4 Dec", "text": "Finished a training-grant check." }
+    ]
+  }
+}
