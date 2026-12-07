@@ -1,11 +1,11 @@
-/* DAC Hub service worker assets/index-z-m-G0Gf.js+icons-5735ce35 — generated, do not edit. */
-const VERSION = "assets/index-z-m-G0Gf.js+icons-5735ce35";
+/* DAC Hub service worker assets/index-C62qIpUD.js+icons-5735ce35 — generated, do not edit. */
+const VERSION = "assets/index-C62qIpUD.js+icons-5735ce35";
 const CACHE = 'dac-hub-' + VERSION;
 const PRECACHE = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
-  "./assets/index-z-m-G0Gf.js",
+  "./assets/index-C62qIpUD.js",
   "./assets/index-hFsEhtJL.css",
   "./icons/app-192-maskable.png",
   "./icons/app-192.png",
